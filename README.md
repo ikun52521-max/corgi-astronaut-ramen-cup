@@ -1,8 +1,8 @@
 # Corgi Astronaut Slurping Ramen in Zero Gravity
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8.svg)](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=badge&utm_campaign=makefun)
-[![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/ikun52521-max/corgi-astronaut-ramen/rank.svg)](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=badge&utm_campaign=makefun)
-[![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/ikun52521-max/corgi-astronaut-ramen/reward.svg)](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=badge&utm_campaign=makefun)
+[![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/ikun52521-max/corgi-astronaut-ramen-cup/rank.svg)](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=badge&utm_campaign=makefun)
+[![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/ikun52521-max/corgi-astronaut-ramen-cup/reward.svg)](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8?utm_source=github&utm_medium=badge&utm_campaign=makefun)
 
 An entry for the [Corgi Astronaut Slurping Ramen in Zero Gravity](https://make.fun/competitions/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8) bounty on [make.fun](https://make.fun).
 
